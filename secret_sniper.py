@@ -69,7 +69,7 @@ TELEGRAM_LINK = "https://t.me/pkt_143"
 GITHUB_LINK = "https://github.com/gravion-ux"
 REPO_LINK = "https://github.com/gravion-ux/secret-sniper"
 TOOL_NAME = "Secret Sniper"
-TOOL_VERSION = "2.2.0"
+TOOL_VERSION = "2.2.1"
 
 
 # ═══════════════════════════════════════════════════════════════════════
